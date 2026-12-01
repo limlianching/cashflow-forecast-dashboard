@@ -1,0 +1,9 @@
+File_month,Posting_date,Amount_USD,Offset_account_name,Category_name,Category_type,Country_code
+2025-11-01,2025-08-07,12000.50,House Bank 1 - Clearing - EFT Payments,AP,Outflow,TW
+2025-11-01,2025-08-07,5000.00,Client Payment,Sales,Inflow,US
+2025-11-01,2025-08-14,3500.00,Vendor Payment,AP,Outflow,MY
+2025-11-01,2025-08-15,8000.00,Client Payment,Sales,Inflow,SG
+2025-11-01,2025-08-21,1500.00,Office Supplies,Opex,Outflow,US
+2025-11-01,2025-09-01,25000.00,Investment,Capital,Inflow,US
+2025-11-01,2025-09-05,2000.00,Rent,Opex,Outflow,SG
+2025-11-01,2025-09-10,4500.00,Consulting,Services,Inflow,MY
